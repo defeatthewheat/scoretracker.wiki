@@ -19,6 +19,11 @@ _Kyle_ - Javascript/Website Grabber
 * Bluetooth 
 * Date
 
+### Completed Tasks
+* Time
+* Battery
+
+
 ### Future Design Tasks
 * How to display Win Probability
 * Fonts choice
